@@ -7,7 +7,7 @@ To build a trusted global marketplace where businesses of all sizes can connect 
 ## Our Mission
 To make buying and selling smarter, safer, and more accessible through innovative technology, intelligent automation, and seamless digital experiences.
 
-Seller Storefront System
+## Seller Storefront System
 JANIFY will provide every approved seller with an independent digital storefront and a unique public URL.
 Storefront Customization
 JANIFY will use a hybrid storefront customization model:
